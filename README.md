@@ -1,6 +1,6 @@
 # Garbage classification based on image
 1. This repository contains the file for a side project, which investigates the accuracy and inference time of three lightweight image classifiers on garbage classification.
-2. The sole purpose of this side project is to select a garbage image classifier to be deployed on my portfolio website (which is a static website).
+2. The sole purpose of this side project is to select a garbage image classifier to be deployed on my portfolio website, which is a static website available from https://chankhaishen2.github.io/My-Website/myAIPlayground.html
 3. The three image classifier compared are MobileNetV3-Small, MobileNetV2 and EfficientNet-B0.
 4. The garbage image dataset originates from https://www.kaggle.com/datasets/asdasdasasdas/garbage-classification?select=Garbage+classification. The dataset contains 2527 images from 6 classes, namely cardboard, glass, metal, paper, plastic and trash.
 
